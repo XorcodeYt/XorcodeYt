@@ -7,7 +7,7 @@ I mainly code in **C++** and **Python**!
 
 ### 🧠 Key Skills
 
-- **Languages**: Python, C/C++, C#, JS
+- **Languages**: Python, C/C++, C#
 - **Systems**: Windows (kernel) & Linux
 - **Main skils**:
      - Unreal Engine internal structure
